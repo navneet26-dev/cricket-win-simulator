@@ -1,0 +1,18 @@
+{
+  "data_source": "ipl_clean_csv",
+  "split": "temporal_holdout (train<=2024, val>2024)",
+  "selected_model": "logistic_regression",
+  "train_matches": 1076,
+  "val_matches": 142,
+  "val_rows": 16306,
+  "baseline_logreg": {
+    "log_loss": 0.4159,
+    "brier_score": 0.1346,
+    "roc_auc": 0.907
+  },
+  "calibrated_gbdt": {
+    "log_loss": 0.4176,
+    "brier_score": 0.1362,
+    "roc_auc": 0.9029
+  }
+}
