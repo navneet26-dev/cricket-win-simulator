@@ -1,6 +1,10 @@
 # Cricket Win Probability & What-If Simulator
 
 A chase win-probability service and scenario sandbox built for T20/IPL broadcast and fantasy analytics workflows.
+## Notes
+- Live Demo: [IPL Chase Win Predictor on Streamlit Cloud](https://cricket-win-simulator-ctqzzdkbzoybxrebpnmjji.streamlit.app/)
+- Streamlit serves automatically from local `artifacts/` fallback when the FastAPI backend is offline.
+- Raw IPL CSVs stay local under `data/raw/` (ignored via `.gitignore`).
 
 ## Framing (AI -> Industry -> Business Value)
 - **AI:** Chase probability models benchmarked on a temporal holdout (`<=2024` train: 1,076 matches, `2025-2026` test: 142 matches / 16,306 balls) with smoothed venue priors and What-If Monte Carlo ranges.
@@ -19,3 +23,5 @@ pip install -r requirements.txt
 python -m src.train
 uvicorn api.app:app --reload
 streamlit run app/streamlit_app.py
+## Live Demo
+- [IPL Chase Win Predictor on Streamlit Cloud](https://cricket-win-simulator-ctqzzdkbzoybxrebpnmjji.streamlit.app/)
